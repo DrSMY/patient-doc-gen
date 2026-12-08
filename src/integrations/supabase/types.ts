@@ -23,6 +23,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           logo?: string | null
@@ -50,6 +51,7 @@ export type Database = {
           name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dosage?: string
@@ -82,6 +84,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dose?: string
@@ -116,18 +119,19 @@ export type Database = {
           date_created: string
           erx: string
           id: string
-          medications: Json
+          medications: NonNullable<Json>
           patient_age: string
           patient_gender: string
           patient_name: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date_created?: string
           erx?: string
           id?: string
-          medications?: Json
+          medications?: NonNullable<Json>
           patient_age?: string
           patient_gender?: string
           patient_name?: string
@@ -138,7 +142,7 @@ export type Database = {
           date_created?: string
           erx?: string
           id?: string
-          medications?: Json
+          medications?: NonNullable<Json>
           patient_age?: string
           patient_gender?: string
           patient_name?: string
@@ -154,6 +158,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           approved?: boolean
           created_at?: string
@@ -177,6 +182,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
